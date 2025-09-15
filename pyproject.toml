@@ -1,0 +1,20 @@
+[project]
+name = "lidarr-manager"
+version = "0.1.0"
+description = "Some lidarr tools for fun and for profit"
+readme = "README.md"
+authors = [
+    { name = "Shane Watson", email = "shane.m.watson@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.2.1",
+    "pyarr>=5.2.0",
+]
+
+[project.scripts]
+lidarr-manager = "lidarr_manager.cli:cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
