@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.scripts]
-lidarr-manager = "lidarr_manager.cli:cli"
+lidarr-manager = "lidarr_manager.cli:main"
 
 [build-system]
 requires = ["hatchling"]
